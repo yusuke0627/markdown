@@ -1,8 +1,6 @@
 # Markdown Reader Lab
 
-TypeScript + Electron で 2 ペインの Markdown リーダーを学ぶための教材と、完成形のサンプル実装です。
-
-## 完成イメージ
+TypeScript + Electron で 2 ペインの Markdown リーダー
 
 - 左側: Markdown を入力する editor
 - 右側: 自前 parser が生成した HTML を表示する viewer
